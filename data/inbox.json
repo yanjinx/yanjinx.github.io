@@ -1,0 +1,4 @@
+{
+  "_hint": "把新发现的岗位对象放进 items 数组，GitHub Actions 每次运行会自动校验链接、去重并合入 data/jobs.json 后推送微信。必填字段：position、company、source_url；可选：company_size、publish_time、recruit_time、headcount、content、article_title、account_name、source_platform、city、category、digest。",
+  "items": []
+}

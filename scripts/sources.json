@@ -1,0 +1,23 @@
+{
+  "rss": {
+    "enabled": false,
+    "engines": ["googleNews", "bingNews"],
+    "queries": [
+      "辽宁 数据治理 招聘",
+      "沈阳 数据治理 招聘",
+      "大连 数据治理 招聘",
+      "辽宁 数据资产 数据质量 招聘",
+      "沈阳 FDE 前沿部署工程师 招聘",
+      "大连 FDE 前线部署工程师 招聘",
+      "辽宁 前沿部署工程师 AI交付 招聘"
+    ]
+  },
+  "watchLists": [
+    "https://gzw.shenyang.gov.cn/rcdwjszl/",
+    "https://gzw.ln.gov.cn/gzw/xxgk/rs/zp/index.shtml",
+    "https://gzw.ln.gov.cn/gzw/wzsy/tzgg/"
+  ],
+  "watchUrls": [],
+  "inboxFile": "data/inbox.json",
+  "leadsFile": "data/leads.json"
+}

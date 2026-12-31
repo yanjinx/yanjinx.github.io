@@ -1,0 +1,30 @@
+{
+  "regionKeywords": [
+    "辽宁", "沈阳", "大连", "鞍山", "抚顺", "本溪", "丹东", "锦州",
+    "营口", "阜新", "辽阳", "盘锦", "铁岭", "朝阳", "葫芦岛", "沈抚"
+  ],
+  "roleKeywords": [
+    "数据治理", "数据资产", "数据管理", "数据质量", "元数据", "主数据",
+    "数据标准", "数据开发", "数据运营", "大数据开发", "数据架构",
+    "FDE", "前沿部署", "前线部署", "前端部署", "Forward Deployed",
+    "AI交付", "AI 交付", "解决方案交付"
+  ],
+  "excludedUrlHosts": [
+    "news.google.com", "www.bing.com", "cn.bing.com",
+    "google.com", "baidu.com", "so.com", "sogou.com"
+  ],
+  "excludedUrlPatterns": [
+    "/search", "keyword=", "query=", "list.htm", "/zhaopin/", "/jobs/?",
+    "page=", "category=", "/channel/", "/sitemap"
+  ],
+  "footerMarkers": [
+    "ICP备", "公网安备", "技术支持单位", "网站地图", "版权所有",
+    "主办单位", "承办单位", "联系我们", "站点声明"
+  ],
+  "brokenPagePatterns": [
+    "页面不存在", "页面未找到", "职位已下线", "该职位已下线", "当前职位审核中",
+    "职位不存在", "招聘已结束", "404 Not Found", "Page Not Found", "参数错误"
+  ],
+  "maxNewPerRun": 20,
+  "requestTimeoutMs": 12000
+}

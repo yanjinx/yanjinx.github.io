@@ -1,0 +1,44 @@
+name: 辽宁数据治理与FDE岗位巡检
+
+on:
+  schedule:
+    # 七段为 GitHub UTC cron：04:07 / 10:07 UTC = 北京时间 12:07 / 18:07
+    - cron: '7 4,10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ln-jobs-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 采集、校验、去重并推送微信
+        env:
+          SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
+        run: node scripts/run.js
+
+      - name: 提交岗位数据变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jobs.json data/leads.json data/last-run.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 定时更新辽宁数据治理与FDE岗位数据"
+            git push
+          else
+            echo "本次无数据变更，跳过提交"
+          fi
